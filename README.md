@@ -31,4 +31,4 @@ JOINs (multiple tables), GROUP BY, CASE, CTEs, window functions (RANK), date fun
 - `screenshots/`: query results
 
 ## Sample Result
-![Monthly revenue](01_monthly_revenue.png)
+![Monthly revenue](Screenshots/01_monthly_revenue.png)
