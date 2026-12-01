@@ -28,7 +28,7 @@ JOINs (multiple tables), GROUP BY, CASE, CTEs, window functions (RANK), date fun
 
 ## Files
 - `olist_analysis.sql`: all queries with comments
-- `screenshots/`: query results
+- `Screenshots/`: query results
 
 ## Sample Result
 ![Monthly revenue](Screenshots/01_monthly_revenue.png)
