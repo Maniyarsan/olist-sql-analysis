@@ -4,7 +4,7 @@
 SQL analysis of a Brazilian e-commerce dataset (about 100K orders across 8 related tables) using MySQL. The project answers six business questions using joins, CTEs, aggregations and window functions.
 
 ## Dataset
-Brazilian E-Commerce Public Dataset by Olist (Kaggle): [paste the Kaggle link here]
+Brazilian E-Commerce Public Dataset by Olist (Kaggle): [https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce]
 
 ## Tools
 MySQL 8, MySQL Workbench
